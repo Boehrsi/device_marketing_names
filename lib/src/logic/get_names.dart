@@ -1,5 +1,3 @@
-library;
-
 import 'package:device_marketing_names/src/logic/base/device_info.dart';
 import 'package:device_marketing_names/src/logic/lookup.dart';
 import 'package:device_marketing_names/src/models/device_type.dart';

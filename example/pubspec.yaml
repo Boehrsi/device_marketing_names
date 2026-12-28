@@ -12,6 +12,7 @@ dependencies:
   device_marketing_names:
     path: ../
 
+  material_ui: ^1.14.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
