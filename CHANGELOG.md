@@ -1,3 +1,7 @@
+## 2.0.7
+
+* Update database (via https://github.com/Boehrsi/device_identifiers at 2026-12-28)
+
 ## 2.0.6
 
 * Update database (via https://github.com/Boehrsi/device_identifiers at 2026-11-08) with new format
